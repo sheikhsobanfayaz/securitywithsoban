@@ -1,8 +1,58 @@
 {
-  "generated_at": "2026-11-28T12:47:58Z",
+  "generated_at": "2026-11-29T13:03:42Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
+    {
+      "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+      "link": "https://isc.sans.edu/diary/rss/33544",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-11-29T09:24:12Z",
+      "published_display": "Nov 29, 2026 09:24 UTC",
+      "summary": "The \"SANS 2026 Holiday Hack Challengeâ„¢: The Pyramid on the Ice\" is now open and can be found here ."
+    },
+    {
+      "title": "YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+      "link": "https://isc.sans.edu/diary/rss/33542",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-11-29T09:23:32Z",
+      "published_display": "Nov 29, 2026 09:23 UTC",
+      "summary": "YARA-X&#39&#x3b;s 1.24.0 release brings 8 improvements and 15 bugfixes."
+    },
+    {
+      "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+      "link": "https://isc.sans.edu/diary/rss/33540",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-11-29T09:21:14Z",
+      "published_display": "Nov 29, 2026 09:21 UTC",
+      "summary": "Wireshark release 4.6.10 fixes 39 vulnerabilities and 14 bugs."
+    },
+    {
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-11-28T17:45:59Z",
+      "published_display": "Nov 28, 2026 17:45 UTC",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access..."
+    },
+    {
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-11-28T15:32:49Z",
+      "published_display": "Nov 28, 2026 15:32 UTC",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]"
+    },
     {
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
@@ -102,56 +152,6 @@
       "published": "2026-11-27T14:00:00Z",
       "published_display": "Nov 27, 2026 14:00 UTC",
       "summary": "Attackers could have disrupted traveler entry into Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana via several vulnerabilities in their online visa and immigration systems."
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "category": "Advisories",
-      "category_slug": "advisories",
-      "published": "2026-11-27T12:00:00Z",
-      "published_display": "Nov 27, 2026 12:00 UTC",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-120705 OSGeo GeoServer XML..."
-    },
-    {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-11-27T11:49:34Z",
-      "published_display": "Nov 27, 2026 11:49 UTC",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT)..."
-    },
-    {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-11-27T11:18:36Z",
-      "published_display": "Nov 27, 2026 11:18 UTC",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]"
-    },
-    {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-11-27T10:32:18Z",
-      "published_display": "Nov 27, 2026 10:32 UTC",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled..."
-    },
-    {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-11-27T10:10:15Z",
-      "published_display": "Nov 27, 2026 10:10 UTC",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]"
     }
   ]
 }
