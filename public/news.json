@@ -1,157 +1,157 @@
 {
-  "generated_at": "2026-12-07T14:51:06Z",
+  "generated_at": "2026-12-08T15:16:26Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
     {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-07T12:21:42Z",
-      "published_display": "Dec 07, 2026 12:21 UTC",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched..."
+      "published": "2026-12-08T15:01:11Z",
+      "published_display": "Dec 08, 2026 15:01 UTC",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can..."
     },
     {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-07T11:39:40Z",
-      "published_display": "Dec 07, 2026 11:39 UTC",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing..."
+      "published": "2026-12-08T11:39:46Z",
+      "published_display": "Dec 08, 2026 11:39 UTC",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several..."
     },
     {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-07T11:18:27Z",
-      "published_display": "Dec 07, 2026 11:18 UTC",
-      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]"
+      "published": "2026-12-08T11:35:20Z",
+      "published_display": "Dec 08, 2026 11:35 UTC",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]"
     },
     {
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-08T11:20:18Z",
+      "published_display": "Dec 08, 2026 11:20 UTC",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for..."
+    },
+    {
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-08T10:49:13Z",
+      "published_display": "Dec 08, 2026 10:49 UTC",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most..."
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-07T09:34:17Z",
-      "published_display": "Dec 07, 2026 09:34 UTC",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934)..."
+      "published": "2026-12-08T09:57:06Z",
+      "published_display": "Dec 08, 2026 09:57 UTC",
+      "summary": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]"
     },
     {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-08T08:48:17Z",
+      "published_display": "Dec 08, 2026 08:48 UTC",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack..."
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-07T08:30:41Z",
-      "published_display": "Dec 07, 2026 08:30 UTC",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA)..."
+      "published": "2026-12-08T08:38:40Z",
+      "published_display": "Dec 08, 2026 08:38 UTC",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]"
     },
     {
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-07T08:28:10Z",
-      "published_display": "Dec 07, 2026 08:28 UTC",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant..."
+      "published": "2026-12-08T07:44:42Z",
+      "published_display": "Dec 08, 2026 07:44 UTC",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you..."
     },
     {
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-08T07:36:09Z",
+      "published_display": "Dec 08, 2026 07:36 UTC",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]"
+    },
+    {
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-07T06:16:21Z",
-      "published_display": "Dec 07, 2026 06:16 UTC",
-      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A..."
+      "published": "2026-12-08T06:10:57Z",
+      "published_display": "Dec 08, 2026 06:10 UTC",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities..."
     },
     {
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-07T05:42:14Z",
-      "published_display": "Dec 07, 2026 05:42 UTC",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions..."
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-      "link": "https://isc.sans.edu/diary/rss/33580",
+      "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
+      "link": "https://isc.sans.edu/diary/rss/33586",
       "source": "SANS ISC",
       "category": "Threat Intel",
       "category_slug": "threat-intel",
-      "published": "2026-12-07T02:15:11Z",
-      "published_display": "Dec 07, 2026 02:15 UTC",
+      "published": "2026-12-08T02:00:03Z",
+      "published_display": "Dec 08, 2026 02:00 UTC",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
     },
     {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-06T21:27:55Z",
-      "published_display": "Dec 06, 2026 21:27 UTC",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's..."
+      "published": "2026-12-08T01:25:53Z",
+      "published_display": "Dec 08, 2026 01:25 UTC",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to..."
     },
     {
-      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-      "link": "https://isc.sans.edu/diary/rss/33578",
-      "source": "SANS ISC",
-      "category": "Threat Intel",
-      "category_slug": "threat-intel",
-      "published": "2026-12-06T21:21:01Z",
-      "published_display": "Dec 06, 2026 21:21 UTC",
-      "summary": "A new major Wireshark version was released: version 5 ."
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-07T22:53:21Z",
+      "published_display": "Dec 07, 2026 22:53 UTC",
+      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable."
     },
     {
-      "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-06T21:01:30Z",
-      "published_display": "Dec 06, 2026 21:01 UTC",
-      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen..."
-    },
-    {
-      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-06T18:36:49Z",
-      "published_display": "Dec 06, 2026 18:36 UTC",
-      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several..."
-    },
-    {
-      "title": "FBI urges automated defenses against AI-powered cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-06T17:23:14Z",
-      "published_display": "Dec 06, 2026 17:23 UTC",
-      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging..."
-    },
-    {
-      "title": "Monash IVF data breach exposes fertility, patient data",
-      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-06T15:13:25Z",
-      "published_display": "Dec 06, 2026 15:13 UTC",
-      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]"
+      "published": "2026-12-07T22:32:02Z",
+      "published_display": "Dec 07, 2026 22:32 UTC",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks..."
     }
   ]
 }
