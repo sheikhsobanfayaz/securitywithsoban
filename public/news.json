@@ -1,157 +1,157 @@
 {
-  "generated_at": "2026-12-10T19:21:53Z",
+  "generated_at": "2026-12-11T20:35:21Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
     {
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "source": "The Hacker News",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-10T18:44:25Z",
-      "published_display": "Dec 10, 2026 18:44 UTC",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577..."
+      "published": "2026-12-11T20:16:48Z",
+      "published_display": "Dec 11, 2026 20:16 UTC",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers..."
     },
     {
-      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
-      "link": "https://isc.sans.edu/diary/rss/33600",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-11T19:28:28Z",
+      "published_display": "Dec 11, 2026 19:28 UTC",
+      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home..."
+    },
+    {
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "link": "https://isc.sans.edu/diary/rss/33616",
       "source": "SANS ISC",
       "category": "Threat Intel",
       "category_slug": "threat-intel",
-      "published": "2026-12-10T18:27:32Z",
-      "published_display": "Dec 10, 2026 18:27 UTC",
-      "summary": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being..."
+      "published": "2026-12-11T18:57:58Z",
+      "published_display": "Dec 11, 2026 18:57 UTC",
+      "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point..."
     },
     {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-10T18:18:28Z",
-      "published_display": "Dec 10, 2026 18:18 UTC",
-      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as..."
-    },
-    {
-      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-10T18:07:02Z",
-      "published_display": "Dec 10, 2026 18:07 UTC",
-      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or..."
-    },
-    {
-      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-      "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-10T17:43:18Z",
-      "published_display": "Dec 10, 2026 17:43 UTC",
-      "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security..."
-    },
-    {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-10T17:28:06Z",
-      "published_display": "Dec 10, 2026 17:28 UTC",
-      "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting..."
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-10T17:14:11Z",
-      "published_display": "Dec 10, 2026 17:14 UTC",
-      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]"
-    },
-    {
-      "title": "Emperador Ransomware Attack Spills From One Company to Another",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
       "source": "Dark Reading",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-10T16:33:02Z",
-      "published_display": "Dec 10, 2026 16:33 UTC",
-      "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack."
+      "published": "2026-12-11T18:26:41Z",
+      "published_display": "Dec 11, 2026 18:26 UTC",
+      "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully..."
     },
     {
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-      "link": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "source": "The Hacker News",
+      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "source": "Dark Reading",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-10T16:23:21Z",
-      "published_display": "Dec 10, 2026 16:23 UTC",
-      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits..."
+      "published": "2026-12-11T18:24:17Z",
+      "published_display": "Dec 11, 2026 18:24 UTC",
+      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
     },
     {
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-10T14:04:41Z",
-      "published_display": "Dec 10, 2026 14:04 UTC",
-      "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]"
+      "published": "2026-12-11T18:20:25Z",
+      "published_display": "Dec 11, 2026 18:20 UTC",
+      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]"
     },
     {
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-10T14:00:57Z",
-      "published_display": "Dec 10, 2026 14:00 UTC",
-      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public..."
-    },
-    {
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-10T12:15:11Z",
-      "published_display": "Dec 10, 2026 12:15 UTC",
-      "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also..."
+      "published": "2026-12-11T17:48:35Z",
+      "published_display": "Dec 11, 2026 17:48 UTC",
+      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges..."
     },
     {
-      "title": "Systerel S2OPC",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-      "source": "CISA Advisories",
-      "category": "Advisories",
-      "category_slug": "advisories",
-      "published": "2026-12-10T12:00:00Z",
-      "published_display": "Dec 10, 2026 12:00 UTC",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC..."
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-11T17:30:58Z",
+      "published_display": "Dec 11, 2026 17:30 UTC",
+      "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a..."
     },
     {
-      "title": "Sungrow Logger1000A",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-      "source": "CISA Advisories",
-      "category": "Advisories",
-      "category_slug": "advisories",
-      "published": "2026-12-10T12:00:00Z",
-      "published_display": "Dec 10, 2026 12:00 UTC",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or..."
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-11T17:09:20Z",
+      "published_display": "Dec 11, 2026 17:09 UTC",
+      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued..."
     },
     {
-      "title": "Dynon SkyView HDX EFIS",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-      "source": "CISA Advisories",
-      "category": "Advisories",
-      "category_slug": "advisories",
-      "published": "2026-12-10T12:00:00Z",
-      "published_display": "Dec 10, 2026 12:00 UTC",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity..."
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-11T16:41:37Z",
+      "published_display": "Dec 11, 2026 16:41 UTC",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to..."
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-11T15:01:11Z",
+      "published_display": "Dec 11, 2026 15:01 UTC",
+      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses..."
+    },
+    {
+      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-11T13:37:18Z",
+      "published_display": "Dec 11, 2026 13:37 UTC",
+      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it..."
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-12-11T13:07:34Z",
+      "published_display": "Dec 11, 2026 13:07 UTC",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks..."
+    },
+    {
+      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-11T12:40:00Z",
+      "published_display": "Dec 11, 2026 12:40 UTC",
+      "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the..."
+    },
+    {
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "link": "https://isc.sans.edu/diary/rss/33604",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-12-11T12:37:07Z",
+      "published_display": "Dec 11, 2026 12:37 UTC",
+      "summary": "Back in January 2025, I wrote a diary about a 12-year-old Netgear router vulnerability being actively exploited in the wild to install a Monero cryptocurrency miner [1]. The..."
     }
   ]
 }
