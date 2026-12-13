@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-12T19:22:41Z",
+  "generated_at": "2026-12-13T18:54:21Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-13T15:26:13Z",
+      "published_display": "Dec 13, 2026 15:26 UTC",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites..."
+    },
+    {
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+      "link": "https://isc.sans.edu/diary/rss/33618",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-12-13T15:02:32Z",
+      "published_display": "Dec 13, 2026 15:02 UTC",
+      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human..."
+    },
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-13T06:14:43Z",
+      "published_display": "Dec 13, 2026 06:14 UTC",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver..."
+    },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
       "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -122,36 +152,6 @@
       "published": "2026-12-11T18:26:41Z",
       "published_display": "Dec 11, 2026 18:26 UTC",
       "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully..."
-    },
-    {
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "source": "Dark Reading",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-11T18:24:17Z",
-      "published_display": "Dec 11, 2026 18:24 UTC",
-      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts."
-    },
-    {
-      "title": "Czech government shuts down IT systems to contain cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-11T18:20:25Z",
-      "published_display": "Dec 11, 2026 18:20 UTC",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]"
-    },
-    {
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-11T17:48:35Z",
-      "published_display": "Dec 11, 2026 17:48 UTC",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges..."
     }
   ]
 }
