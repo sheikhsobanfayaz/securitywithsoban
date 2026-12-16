@@ -1,157 +1,157 @@
 {
-  "generated_at": "2026-12-14T20:32:31Z",
+  "generated_at": "2026-12-16T00:06:53Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
     {
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-14T19:32:22Z",
-      "published_display": "Dec 14, 2026 19:32 UTC",
-      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit..."
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-14T17:01:55Z",
-      "published_display": "Dec 14, 2026 17:01 UTC",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft..."
-    },
-    {
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-14T16:52:05Z",
-      "published_display": "Dec 14, 2026 16:52 UTC",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds..."
-    },
-    {
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-14T16:36:17Z",
-      "published_display": "Dec 14, 2026 16:36 UTC",
-      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than..."
-    },
-    {
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-14T15:37:39Z",
-      "published_display": "Dec 14, 2026 15:37 UTC",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread..."
-    },
-    {
-      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
       "source": "Dark Reading",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T15:33:19Z",
-      "published_display": "Dec 14, 2026 15:33 UTC",
-      "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far."
+      "published": "2026-12-15T22:27:20Z",
+      "published_display": "Dec 15, 2026 22:27 UTC",
+      "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research."
     },
     {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-15T22:06:45Z",
+      "published_display": "Dec 15, 2026 22:06 UTC",
+      "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
+    },
+    {
+      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
+      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-15T21:06:58Z",
+      "published_display": "Dec 15, 2026 21:06 UTC",
+      "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more."
+    },
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T15:01:11Z",
-      "published_display": "Dec 14, 2026 15:01 UTC",
-      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security..."
+      "published": "2026-12-15T20:53:52Z",
+      "published_display": "Dec 15, 2026 20:53 UTC",
+      "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]"
     },
     {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T14:04:56Z",
-      "published_display": "Dec 14, 2026 14:04 UTC",
-      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service..."
+      "published": "2026-12-15T20:00:03Z",
+      "published_display": "Dec 15, 2026 20:00 UTC",
+      "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and..."
     },
     {
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-15T17:46:26Z",
+      "published_display": "Dec 15, 2026 17:46 UTC",
+      "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation."
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T13:16:33Z",
-      "published_display": "Dec 14, 2026 13:16 UTC",
-      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty..."
+      "published": "2026-12-15T16:22:43Z",
+      "published_display": "Dec 15, 2026 16:22 UTC",
+      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The..."
     },
     {
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-14T13:16:08Z",
-      "published_display": "Dec 14, 2026 13:16 UTC",
-      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting..."
-    },
-    {
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T12:53:26Z",
-      "published_display": "Dec 14, 2026 12:53 UTC",
-      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]"
+      "published": "2026-12-15T16:18:25Z",
+      "published_display": "Dec 15, 2026 16:18 UTC",
+      "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just..."
     },
     {
-      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-      "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-      "source": "CISA Advisories",
-      "category": "Advisories",
-      "category_slug": "advisories",
-      "published": "2026-12-14T12:00:00Z",
-      "published_display": "Dec 14, 2026 12:00 UTC",
-      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role..."
+      "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-15T16:10:25Z",
+      "published_display": "Dec 15, 2026 16:10 UTC",
+      "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated..."
     },
     {
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T11:46:23Z",
-      "published_display": "Dec 14, 2026 11:46 UTC",
-      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]"
+      "published": "2026-12-15T16:00:30Z",
+      "published_display": "Dec 15, 2026 16:00 UTC",
+      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer..."
     },
     {
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-15T15:01:11Z",
+      "published_display": "Dec 15, 2026 15:01 UTC",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential..."
+    },
+    {
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T11:40:03Z",
-      "published_display": "Dec 14, 2026 11:40 UTC",
-      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with..."
+      "published": "2026-12-15T14:27:17Z",
+      "published_display": "Dec 15, 2026 14:27 UTC",
+      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes..."
     },
     {
-      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-      "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+      "link": "https://isc.sans.edu/diary/rss/33626",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-12-15T13:33:19Z",
+      "published_display": "Dec 15, 2026 13:33 UTC",
+      "summary": "Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited."
+    },
+    {
+      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-14T10:59:08Z",
-      "published_display": "Dec 14, 2026 10:59 UTC",
-      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over..."
+      "published": "2026-12-15T12:40:00Z",
+      "published_display": "Dec 15, 2026 12:40 UTC",
+      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For..."
+    },
+    {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-15T12:35:00Z",
+      "published_display": "Dec 15, 2026 12:35 UTC",
+      "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The..."
     }
   ]
 }
