@@ -1,157 +1,157 @@
 {
-  "generated_at": "2026-12-17T10:50:29Z",
+  "generated_at": "2026-12-18T10:24:47Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
     {
-      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 10th)",
-      "link": "https://isc.sans.edu/diary/rss/33596",
-      "source": "SANS ISC",
-      "category": "Threat Intel",
-      "category_slug": "threat-intel",
-      "published": "2026-12-17T10:33:20Z",
-      "published_display": "Dec 17, 2026 10:33 UTC",
-      "summary": "[This is a Guest Diary by Mishal Thomas, an ISC intern as part of the SANS.edu BACS program]"
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-17T10:00:00Z",
-      "published_display": "Dec 17, 2026 10:00 UTC",
-      "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]"
+      "published": "2026-12-18T09:16:32Z",
+      "published_display": "Dec 18, 2026 09:16 UTC",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]"
     },
     {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-17T08:47:35Z",
-      "published_display": "Dec 17, 2026 08:47 UTC",
-      "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation..."
+      "published": "2026-12-18T08:56:08Z",
+      "published_display": "Dec 18, 2026 08:56 UTC",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and..."
     },
     {
-      "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "title": "1Password links November security breach to fake job interview",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-18T08:13:51Z",
+      "published_display": "Dec 18, 2026 08:13 UTC",
+      "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]"
+    },
+    {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-17T08:36:28Z",
-      "published_display": "Dec 17, 2026 08:36 UTC",
-      "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries..."
+      "published": "2026-12-18T06:04:58Z",
+      "published_display": "Dec 18, 2026 06:04 UTC",
+      "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the..."
     },
     {
-      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-      "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-17T08:30:11Z",
-      "published_display": "Dec 17, 2026 08:30 UTC",
-      "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations..."
+      "published": "2026-12-18T06:00:54Z",
+      "published_display": "Dec 18, 2026 06:00 UTC",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this..."
     },
     {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-17T08:01:26Z",
-      "published_display": "Dec 17, 2026 08:01 UTC",
-      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident..."
+      "published": "2026-12-18T05:21:43Z",
+      "published_display": "Dec 18, 2026 05:21 UTC",
+      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an..."
     },
     {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-17T07:14:15Z",
-      "published_display": "Dec 17, 2026 07:14 UTC",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module..."
+      "published": "2026-12-18T05:21:26Z",
+      "published_display": "Dec 18, 2026 05:21 UTC",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the..."
     },
     {
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "source": "Dark Reading",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-17T06:00:00Z",
-      "published_display": "Dec 17, 2026 06:00 UTC",
-      "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies."
-    },
-    {
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-17T05:16:22Z",
-      "published_display": "Dec 17, 2026 05:16 UTC",
-      "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score..."
+      "published": "2026-12-18T05:18:19Z",
+      "published_display": "Dec 18, 2026 05:18 UTC",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical..."
     },
     {
-      "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
-      "link": "https://isc.sans.edu/diary/rss/33634",
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "link": "https://isc.sans.edu/diary/rss/33640",
       "source": "SANS ISC",
       "category": "Threat Intel",
       "category_slug": "threat-intel",
-      "published": "2026-12-17T02:55:12Z",
-      "published_display": "Dec 17, 2026 02:55 UTC",
+      "published": "2026-12-18T03:05:10Z",
+      "published_display": "Dec 18, 2026 03:05 UTC",
       "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
     },
     {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-17T01:34:34Z",
-      "published_display": "Dec 17, 2026 01:34 UTC",
-      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the..."
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "link": "https://isc.sans.edu/diary/rss/33636",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-12-18T01:04:20Z",
+      "published_display": "Dec 18, 2026 01:04 UTC",
+      "summary": "If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and..."
     },
     {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-16T22:32:21Z",
-      "published_display": "Dec 16, 2026 22:32 UTC",
-      "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]"
-    },
-    {
-      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
       "source": "Dark Reading",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-16T22:23:17Z",
-      "published_display": "Dec 16, 2026 22:23 UTC",
-      "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections."
+      "published": "2026-12-17T22:35:32Z",
+      "published_display": "Dec 17, 2026 22:35 UTC",
+      "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions."
     },
     {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-17T21:30:07Z",
+      "published_display": "Dec 17, 2026 21:30 UTC",
+      "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding..."
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-16T21:37:40Z",
-      "published_display": "Dec 16, 2026 21:37 UTC",
-      "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking..."
+      "published": "2026-12-17T20:19:23Z",
+      "published_display": "Dec 17, 2026 20:19 UTC",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including..."
     },
     {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-17T19:48:21Z",
+      "published_display": "Dec 17, 2026 19:48 UTC",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported..."
+    },
+    {
+      "title": "Redis suffers security breach exposing customer database backups",
+      "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-16T20:46:03Z",
-      "published_display": "Dec 16, 2026 20:46 UTC",
-      "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]"
+      "published": "2026-12-17T19:24:00Z",
+      "published_display": "Dec 17, 2026 19:24 UTC",
+      "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]"
     }
   ]
 }
