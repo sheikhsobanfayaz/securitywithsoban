@@ -1,8 +1,78 @@
 {
-  "generated_at": "2026-12-20T09:58:04Z",
+  "generated_at": "2026-12-21T11:36:54Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
+    {
+      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-21T11:30:35Z",
+      "published_display": "Dec 21, 2026 11:30 UTC",
+      "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen..."
+    },
+    {
+      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-21T11:14:11Z",
+      "published_display": "Dec 21, 2026 11:14 UTC",
+      "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds..."
+    },
+    {
+      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-21T11:05:15Z",
+      "published_display": "Dec 21, 2026 11:05 UTC",
+      "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare..."
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-21T07:27:23Z",
+      "published_display": "Dec 21, 2026 07:27 UTC",
+      "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow..."
+    },
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-21T03:53:54Z",
+      "published_display": "Dec 21, 2026 03:53 UTC",
+      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators'..."
+    },
+    {
+      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "link": "https://isc.sans.edu/diary/rss/33642",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2026-12-21T02:05:17Z",
+      "published_display": "Dec 21, 2026 02:05 UTC",
+      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-20T15:26:44Z",
+      "published_display": "Dec 20, 2026 15:26 UTC",
+      "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure..."
+    },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -82,76 +152,6 @@
       "published": "2026-12-18T21:11:31Z",
       "published_display": "Dec 18, 2026 21:11 UTC",
       "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their..."
-    },
-    {
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-18T20:12:09Z",
-      "published_display": "Dec 18, 2026 20:12 UTC",
-      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-18T19:54:51Z",
-      "published_display": "Dec 18, 2026 19:54 UTC",
-      "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with..."
-    },
-    {
-      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-      "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-      "source": "Dark Reading",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-18T18:38:26Z",
-      "published_display": "Dec 18, 2026 18:38 UTC",
-      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
-    },
-    {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-18T17:45:31Z",
-      "published_display": "Dec 18, 2026 17:45 UTC",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new..."
-    },
-    {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-18T17:44:35Z",
-      "published_display": "Dec 18, 2026 17:44 UTC",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it..."
-    },
-    {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-18T15:00:10Z",
-      "published_display": "Dec 18, 2026 15:00 UTC",
-      "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why..."
-    },
-    {
-      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-      "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-      "source": "Dark Reading",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-18T15:00:00Z",
-      "published_display": "Dec 18, 2026 15:00 UTC",
-      "summary": "If your team can't report time to ownership, you need to build that metric."
     }
   ]
 }
