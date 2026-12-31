@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:38:07Z",
+  "generated_at": "2026-12-31T11:59:35Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
@@ -14,144 +14,144 @@
       "summary": "Know_Your_Attack_EL.jpg"
     },
     {
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T08:51:31Z",
+      "published_display": "Dec 31, 2026 08:51 UTC",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth..."
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T08:48:35Z",
+      "published_display": "Dec 31, 2026 08:48 UTC",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG..."
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T08:34:19Z",
+      "published_display": "Dec 31, 2026 08:34 UTC",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the..."
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-30T09:16:32Z",
-      "published_display": "Dec 30, 2026 09:16 UTC",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]"
+      "published": "2026-12-31T08:15:23Z",
+      "published_display": "Dec 31, 2026 08:15 UTC",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open..."
     },
     {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T02:17:50Z",
+      "published_display": "Dec 31, 2026 02:17 UTC",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for..."
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T01:18:44Z",
+      "published_display": "Dec 31, 2026 01:18 UTC",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our..."
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T01:14:13Z",
+      "published_display": "Dec 31, 2026 01:14 UTC",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The..."
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-30T08:14:11Z",
-      "published_display": "Dec 30, 2026 08:14 UTC",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services..."
+      "published": "2026-12-30T22:47:28Z",
+      "published_display": "Dec 30, 2026 22:47 UTC",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps..."
     },
     {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-30T07:57:59Z",
-      "published_display": "Dec 30, 2026 07:57 UTC",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of..."
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-30T05:18:45Z",
-      "published_display": "Dec 30, 2026 05:18 UTC",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and..."
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-30T02:38:42Z",
-      "published_display": "Dec 30, 2026 02:38 UTC",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice..."
-    },
-    {
-      "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
-      "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
-      "source": "Dark Reading",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-30T02:00:00Z",
-      "published_display": "Dec 30, 2026 02:00 UTC",
-      "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty..."
-    },
-    {
-      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
-      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-      "source": "Krebs on Security",
-      "category": "Threat Intel",
-      "category_slug": "threat-intel",
-      "published": "2026-12-29T23:17:21Z",
-      "published_display": "Dec 29, 2026 23:17 UTC",
-      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've..."
-    },
-    {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-29T20:36:45Z",
-      "published_display": "Dec 29, 2026 20:36 UTC",
-      "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed..."
+      "published": "2026-12-30T16:31:42Z",
+      "published_display": "Dec 30, 2026 16:31 UTC",
+      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their..."
     },
     {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-29T19:17:32Z",
-      "published_display": "Dec 29, 2026 19:17 UTC",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]"
-    },
-    {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-29T16:32:43Z",
-      "published_display": "Dec 29, 2026 16:32 UTC",
-      "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-29T16:11:48Z",
-      "published_display": "Dec 29, 2026 16:11 UTC",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and..."
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-29T16:11:45Z",
-      "published_display": "Dec 29, 2026 16:11 UTC",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android..."
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-29T16:07:53Z",
-      "published_display": "Dec 29, 2026 16:07 UTC",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software..."
-    },
-    {
-      "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
-      "link": "https://isc.sans.edu/diary/rss/33660",
+      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
+      "link": "https://isc.sans.edu/diary/rss/33662",
       "source": "SANS ISC",
       "category": "Threat Intel",
       "category_slug": "threat-intel",
-      "published": "2026-12-29T15:39:31Z",
-      "published_display": "Dec 29, 2026 15:39 UTC",
-      "summary": "(c) SANS Internet Storm Center. https://isc.sans.edu Creative Commons Attribution-Noncommercial 3.0 United States License."
+      "published": "2026-12-30T15:45:03Z",
+      "published_display": "Dec 30, 2026 15:45 UTC",
+      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and..."
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-30T15:26:18Z",
+      "published_display": "Dec 30, 2026 15:26 UTC",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]"
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-30T15:18:58Z",
+      "published_display": "Dec 30, 2026 15:18 UTC",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from..."
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-30T15:07:26Z",
+      "published_display": "Dec 30, 2026 15:07 UTC",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass..."
+    },
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-30T14:00:00Z",
+      "published_display": "Dec 30, 2026 14:00 UTC",
+      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week."
     }
   ]
 }
