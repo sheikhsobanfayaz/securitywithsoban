@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:59:35Z",
+  "generated_at": "2027-01-01T12:18:36Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
@@ -14,144 +14,144 @@
       "summary": "Know_Your_Attack_EL.jpg"
     },
     {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-31T08:51:31Z",
-      "published_display": "Dec 31, 2026 08:51 UTC",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth..."
+      "published": "2027-01-01T11:30:00Z",
+      "published_display": "Jan 01, 2027 11:30 UTC",
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing..."
     },
     {
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-31T08:48:35Z",
-      "published_display": "Dec 31, 2026 08:48 UTC",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG..."
+      "published": "2027-01-01T11:20:28Z",
+      "published_display": "Jan 01, 2027 11:20 UTC",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents..."
     },
     {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "source": "The Hacker News",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-31T08:34:19Z",
-      "published_display": "Dec 31, 2026 08:34 UTC",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the..."
+      "published": "2027-01-01T10:32:44Z",
+      "published_display": "Jan 01, 2027 10:32 UTC",
+      "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a..."
     },
     {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2027-01-01T07:02:29Z",
+      "published_display": "Jan 01, 2027 07:02 UTC",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins..."
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2027-01-01T06:54:38Z",
+      "published_display": "Jan 01, 2027 06:54 UTC",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party..."
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2027-01-01T05:47:13Z",
+      "published_display": "Jan 01, 2027 05:47 UTC",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform..."
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2027-01-01T02:03:26Z",
+      "published_display": "Jan 01, 2027 02:03 UTC",
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have..."
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-31T08:15:23Z",
-      "published_display": "Dec 31, 2026 08:15 UTC",
-      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open..."
+      "published": "2026-12-31T20:56:54Z",
+      "published_display": "Dec 31, 2026 20:56 UTC",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled..."
     },
     {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-31T02:17:50Z",
-      "published_display": "Dec 31, 2026 02:17 UTC",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for..."
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-31T01:18:44Z",
-      "published_display": "Dec 31, 2026 01:18 UTC",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our..."
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-31T01:14:13Z",
-      "published_display": "Dec 31, 2026 01:14 UTC",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The..."
-    },
-    {
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-30T22:47:28Z",
-      "published_display": "Dec 30, 2026 22:47 UTC",
-      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps..."
+      "published": "2026-12-31T16:14:11Z",
+      "published_display": "Dec 31, 2026 16:14 UTC",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]"
     },
     {
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-30T16:31:42Z",
-      "published_display": "Dec 30, 2026 16:31 UTC",
-      "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their..."
+      "published": "2026-12-31T15:49:47Z",
+      "published_display": "Dec 31, 2026 15:49 UTC",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]"
     },
     {
-      "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
-      "link": "https://isc.sans.edu/diary/rss/33662",
-      "source": "SANS ISC",
-      "category": "Threat Intel",
-      "category_slug": "threat-intel",
-      "published": "2026-12-30T15:45:03Z",
-      "published_display": "Dec 30, 2026 15:45 UTC",
-      "summary": "All Human, No AI (yes spellcheck)... It has been a sincere privilege Dr J! At first, when I sat down to write this, it was going to be a harsh rant on physical security and..."
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T15:17:26Z",
+      "published_display": "Dec 31, 2026 15:17 UTC",
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform..."
     },
     {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
       "source": "BleepingComputer",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-30T15:26:18Z",
-      "published_display": "Dec 30, 2026 15:26 UTC",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]"
+      "published": "2026-12-31T14:45:30Z",
+      "published_display": "Dec 31, 2026 14:45 UTC",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]"
     },
     {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-30T15:18:58Z",
-      "published_display": "Dec 30, 2026 15:18 UTC",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from..."
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-30T15:07:26Z",
-      "published_display": "Dec 30, 2026 15:07 UTC",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass..."
-    },
-    {
-      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
-      "link": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
       "source": "Dark Reading",
       "category": "Security News",
       "category_slug": "security-news",
-      "published": "2026-12-30T14:00:00Z",
-      "published_display": "Dec 30, 2026 14:00 UTC",
-      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week."
+      "published": "2026-12-31T14:30:54Z",
+      "published_display": "Dec 31, 2026 14:30 UTC",
+      "summary": "analytics-andreypopov-getty-2264719422.jpg"
+    },
+    {
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "source": "Dark Reading",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2026-12-31T14:00:00Z",
+      "published_display": "Dec 31, 2026 14:00 UTC",
+      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year."
     }
   ]
 }
