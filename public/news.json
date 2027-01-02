@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:18:36Z",
+  "generated_at": "2027-01-02T11:11:38Z",
   "sources_checked": 6,
   "sources_succeeded": 6,
   "items": [
@@ -12,6 +12,36 @@
       "published": "2027-02-09T16:00:00Z",
       "published_display": "Feb 09, 2027 16:00 UTC",
       "summary": "Know_Your_Attack_EL.jpg"
+    },
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2027-01-02T01:52:58Z",
+      "published_display": "Jan 02, 2027 01:52 UTC",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings..."
+    },
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "source": "BleepingComputer",
+      "category": "Security News",
+      "category_slug": "security-news",
+      "published": "2027-01-01T13:31:39Z",
+      "published_display": "Jan 01, 2027 13:31 UTC",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack..."
+    },
+    {
+      "title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+      "link": "https://isc.sans.edu/diary/rss/33666",
+      "source": "SANS ISC",
+      "category": "Threat Intel",
+      "category_slug": "threat-intel",
+      "published": "2027-01-01T13:20:57Z",
+      "published_display": "Jan 01, 2027 13:20 UTC",
+      "summary": "Introduction"
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -122,36 +152,6 @@
       "published": "2026-12-31T15:17:26Z",
       "published_display": "Dec 31, 2026 15:17 UTC",
       "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform..."
-    },
-    {
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "source": "BleepingComputer",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-31T14:45:30Z",
-      "published_display": "Dec 31, 2026 14:45 UTC",
-      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]"
-    },
-    {
-      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
-      "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
-      "source": "Dark Reading",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-31T14:30:54Z",
-      "published_display": "Dec 31, 2026 14:30 UTC",
-      "summary": "analytics-andreypopov-getty-2264719422.jpg"
-    },
-    {
-      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
-      "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
-      "source": "Dark Reading",
-      "category": "Security News",
-      "category_slug": "security-news",
-      "published": "2026-12-31T14:00:00Z",
-      "published_display": "Dec 31, 2026 14:00 UTC",
-      "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year."
     }
   ]
 }
